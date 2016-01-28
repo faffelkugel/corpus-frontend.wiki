@@ -19,5 +19,5 @@
     $large:   4.0rem; //40px
     $medium:  3.2rem; //32px
     $small:   2.4rem; //24px
-    $x-small: 1.4rem; //14px
-    $tiny:    1.0rem; //10px
+$x-small: 1.4rem; //14px\
+$tiny:    1.0rem; //10px\
