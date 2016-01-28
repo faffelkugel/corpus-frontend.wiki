@@ -12,6 +12,7 @@
     $secondarycolor: #b151ca;
     $darkcolor: #23282c;
     $lightcolor: #ffffff;
+    $background-color: #1A1E21;
 
 ## Air/Size Tables
     $huge:    6.4rem;    // 64px
