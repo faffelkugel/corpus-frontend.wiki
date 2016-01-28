@@ -2,11 +2,11 @@
 
 ## Colors
 ### Section colors
-$trainingcolor: #ffab1a;
-$dietcolor: #00bd53;
-$todaycolor: #e92734;
-$mecolor: #2196f3;
-$morecolor: #c3af91;
+    $trainingcolor: #ffab1a;
+    $dietcolor: #00bd53;
+    $todaycolor: #e92734;
+    $mecolor: #2196f3;
+    $morecolor: #c3af91;
 
 ### Other colors
 $secondarycolor: #b151ca;
