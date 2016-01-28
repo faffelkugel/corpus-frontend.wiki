@@ -14,7 +14,7 @@
     $lightcolor: #ffffff;
 
 ## Air/Size Tables
-    $huge: 6.4rem;
+    $huge: 6.4rem;    // 64px
     $x-large: 4.8rem;
     $large: 4.0rem;
     $medium: 3.2rem;
