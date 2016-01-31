@@ -8,7 +8,7 @@
     $mecolor: #2196f3;
     $morecolor: #c3af91;
 
-### Other colors
+### Secondary colors
     $secondarycolor: #b151ca;
     $darkcolor: #23282c;
     $lightcolor: #ffffff;
