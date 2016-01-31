@@ -1,12 +1,12 @@
 # Colors
-## Section colors
+### Section colors
     $trainingcolor: #ffab1a;
     $dietcolor: #00bd53;
     $todaycolor: #e92734;
     $mecolor: #2196f3;
     $morecolor: #c3af91;
 
-## Secondary colors
+### Secondary colors
     $secondarycolor: #b151ca;
     $darkcolor: #23282c;
     $lightcolor: #ffffff;
